@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0069-sqrtx) |
 | [0227-basic-calculator-ii](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0227-basic-calculator-ii) |
 | [0292-nim-game](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0292-nim-game) |
+| [0357-count-numbers-with-unique-digits](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0357-count-numbers-with-unique-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/bavakarni05/Leetcode-Problems/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/bavakarni05/Leetcode-Problems/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3945-digit-frequency-score](https://github.com/bavakarni05/Leetcode-Problems/tree/master/3945-digit-frequency-score) |
@@ -104,4 +105,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0023-merge-k-sorted-lists) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0357-count-numbers-with-unique-digits](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0357-count-numbers-with-unique-digits) |
+## Backtracking
+|  |
+| ------- |
+| [0357-count-numbers-with-unique-digits](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0357-count-numbers-with-unique-digits) |
 <!---LeetCode Topics End-->
