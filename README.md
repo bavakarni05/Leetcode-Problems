@@ -5,12 +5,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0073-set-matrix-zeroes) |
+| [0076-minimum-window-substring](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0076-minimum-window-substring) |
 | [0219-contains-duplicate-ii](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0219-contains-duplicate-ii) |
 | [0383-ransom-note](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0383-ransom-note) |
 | [3945-digit-frequency-score](https://github.com/bavakarni05/Leetcode-Problems/tree/master/3945-digit-frequency-score) |
 ## String
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0076-minimum-window-substring) |
 | [0227-basic-calculator-ii](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0227-basic-calculator-ii) |
 | [0383-ransom-note](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0383-ransom-note) |
 ## Counting
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0076-minimum-window-substring](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0076-minimum-window-substring) |
 | [0219-contains-duplicate-ii](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0219-contains-duplicate-ii) |
 ## Binary Search
 |  |
