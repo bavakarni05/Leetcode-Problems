@@ -136,4 +136,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0287-find-the-duplicate-number) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/bavakarni05/Leetcode-Problems/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
