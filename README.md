@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0076-minimum-window-substring) |
 | [0219-contains-duplicate-ii](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0219-contains-duplicate-ii) |
 | [0383-ransom-note](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0383-ransom-note) |
+| [1796-second-largest-digit-in-a-string](https://github.com/bavakarni05/Leetcode-Problems/tree/master/1796-second-largest-digit-in-a-string) |
 | [3945-digit-frequency-score](https://github.com/bavakarni05/Leetcode-Problems/tree/master/3945-digit-frequency-score) |
 ## String
 |  |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0076-minimum-window-substring) |
 | [0227-basic-calculator-ii](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0227-basic-calculator-ii) |
 | [0383-ransom-note](https://github.com/bavakarni05/Leetcode-Problems/tree/master/0383-ransom-note) |
+| [1796-second-largest-digit-in-a-string](https://github.com/bavakarni05/Leetcode-Problems/tree/master/1796-second-largest-digit-in-a-string) |
 ## Counting
 |  |
 | ------- |
